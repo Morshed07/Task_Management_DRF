@@ -48,3 +48,5 @@ atlassian-ide-plugin.xml
 # Python # 
 *.py[cod] 
 *$py.class 
+config.bat
+node_modules
